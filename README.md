@@ -5,8 +5,7 @@
 📋 Overview
 The dataset classfies individual as earning <=50K or >50K annually. This dashboard Explores which factors education, marital status, hours worked, age, gender, and nationality - Correlate most strongly with higher income.
 
-📊 Dashboard Sheets
-  Sheet	                                
+📊 Dashboard Sheets                                
 - Income:                               Distribution	Overall split of <=50K vs >50K earners
 - Education vs Income:	                Income levels across education tiers
 - Marital Status vs Income:	            Income breakdown by marital status
