@@ -1,11 +1,11 @@
-# Adult_Income_Analysis
+📊 Adult_Income_Analysis
 Interactive Tableau dashboard analysing the UCI Adult Income data set to uncover patterns in income distribution across demographics, education, occupation and work habits.
 Built during my Data Analyst Internship at CTTC Bhubaneswar.
 
-# Overview
+📋 Overview
 The dataset classfies individual as earning <=50K or >50K annually. This dashboard Explores which factors education, marital status, hours worked, age, gender, and nationality - Correlate most strongly with higher income.
 
-# Dashboard Sheets
+📊 Dashboard Sheets
 Dashboard Sheets
 Sheet	                                What it shows
 Income                                Distribution	Overall split of <=50K vs >50K earners
@@ -17,17 +17,17 @@ Hours Worked per Week	                Distribution of weekly work hours by incom
 Top 10 Countries	                    Country-wise record counts
 Income Count	                        Gender-wise breakdown within each income bracket
 
-# Tools Used
+🛠️ Tools Used
 Python - Data Cleaning, Data Preprocessing and other analysis techniques
 Tableau — Dashboard design and visualization
 UCI Adult Income Dataset — Data source
 
-# Files in this Repo
+📁 Files in this Repo
 Adult.ipynb - Python Notebook
 Adult_Income_Analysis.twbx — Tableau Packaged Workbook
 Dashboard.png — Dashboard Screenshot
 README.md — This File
 
-# About Me
+👤 About Me
 Built by Hrishita Rout, B.Tech CSE Student
 LinkedIn: https://www.linkedin.com/in/hrishita-rout-07a59b380/
